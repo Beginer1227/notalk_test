@@ -1,0 +1,9 @@
+# BP BLE Bridge - Linux 依赖
+# 安装: pip install -r requirements.txt
+
+bleak>=0.21.1
+
+# Linux 系统依赖 (需用 apt 等安装):
+#   sudo apt install -y bluetooth bluez bluez-hcidump
+#   sudo systemctl enable bluetooth
+#   sudo systemctl start bluetooth
